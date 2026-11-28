@@ -337,9 +337,9 @@ eval:
 plots:
 	go run ./cmd/plots
 
-# 11. compile the article (needs latexmk, pgfplots, natbib)
+# 11. compile the article and the highlights (needs latexmk, pgfplots, elsarticle)
 paper:
-	cd paper && latexmk -pdf -interaction=nonstopmode main.tex
+	cd paper && latexmk -pdf -interaction=nonstopmode main.tex highlights.tex
 
 test:
 	go vet ./... && go test ./...
