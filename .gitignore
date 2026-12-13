@@ -11,3 +11,6 @@ paper/*.fls
 paper/*.log
 paper/*.out
 paper/*.pdf
+paper/*.bcf
+paper/*.run.xml
+paper/*.spl
