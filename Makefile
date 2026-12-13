@@ -337,9 +337,10 @@ eval:
 plots:
 	go run ./cmd/plots
 
-# 11. compile the article and the highlights (needs latexmk, pgfplots, elsarticle)
+# 11. compile the article in the JAIR format (needs latexmk, biber, biblatex, pgfplots and the acmart fonts;
+#     Debian/Ubuntu: apt install biber texlive-bibtex-extra texlive-fonts-extra)
 paper:
-	cd paper && latexmk -pdf -interaction=nonstopmode main.tex highlights.tex
+	cd paper && latexmk -pdf -interaction=nonstopmode main.tex
 
 test:
 	go vet ./... && go test ./...
